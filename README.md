@@ -38,7 +38,7 @@ Uygulama kimliği: **`com.gursoft.codedogweb`** (Android `applicationId` ve iOS 
    cd codedog
    ./setup.sh
    ```
-   Windows'ta Git Bash ile çalıştırın veya adımları elle yapın: `flutter create --org com.gursoft --project-name codedog --platforms android,ios .` ardından `platform_overrides/android/AndroidManifest.xml` dosyasını `android/app/src/main/` içine kopyalayın.
+   Windows'ta Git Bash ile çalıştırın veya adımları elle yapın: `flutter create --org com.gursoft --project-name codedog --platforms android,ios .` ardından `platform_overrides/android/AndroidManifest.xml` dosyasını `android/app/src/main/` içine kopyalayın ve `android/app/build.gradle.kts` içindeki `applicationId` değerini `"com.gursoft.codedogweb"` yapın.
 4. Android Studio → **File → Open** → `codedog` klasörü. Üstteki cihaz menüsünden emülatör / telefon seçip ▶ **Run** (`lib/main.dart`).
 5. Çıktılar:
    - Android: **Build → Flutter → Build APK** veya `flutter build apk --release --no-tree-shake-icons` / `flutter build appbundle --no-tree-shake-icons`
