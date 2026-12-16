@@ -142,7 +142,7 @@ class SettingsScreen extends StatelessWidget {
         ListTile(
           leading: ClipRRect(borderRadius: BorderRadius.circular(8), child: Image.asset('assets/logo/codedog_mark.png', width: 40, height: 40)),
           title: const Text('CodeDog Web Developer', style: TextStyle(fontWeight: FontWeight.w700)),
-          subtitle: const Text('v2.0.0 · Web IDE · FTP · SSH'),
+          subtitle: const Text('v1.0.0 · Web IDE · FTP · SSH'),
         ),
       ],
     );
