@@ -132,3 +132,7 @@ lib/
   screens/                  ana ekran, sunucular, SSH, terminal, uzak/yerel gezgin, editör, ayarlar
   widgets/common.dart       dosya ikonları, diyaloglar, ilerleme penceresi
 ```
+
+## Gizlilik
+
+Gizlilik politikası: [PRIVACY.md](PRIVACY.md)

@@ -1,54 +1,49 @@
-# CodeDog – Gizlilik Politikası / Privacy Policy
+# CodeDog Web Developer – Gizlilik Politikası / Privacy Policy
 
-**Son güncelleme / Last updated:** 10 Aralık 2026 / December 10, 2026
-**Geliştirici / Developer:** Gursoft · info@gursoft.com
+Son güncelleme / Last updated: 16 Aralık 2026 / December 16, 2026
+
+Geliştirici / Developer: Gursoft Yazılım – Hüseyin GÜRBUNAR · info@gursoft.com · https://www.gursoft.com
 
 ---
 
 ## Türkçe
 
-CodeDog, PHP dosyalarını düzenlemek ve kendi FTP sunucularınızla dosya alışverişi yapmak için geliştirilmiş bir uygulamadır. Gizliliğinize saygı duyuyoruz.
+CodeDog Web Developer ("Uygulama"), web geliştiricileri için bir kod editörü, FTP/FTPS istemcisi ve SSH terminalidir.
 
-**Topladığımız veriler:** Hiçbiri. CodeDog hesap oluşturmaz, kişisel veri toplamaz, reklam veya analiz (analytics) aracı içermez, izleme yapmaz ve hiçbir veriyi geliştiriciye ya da üçüncü taraflara göndermez.
+**Topladığımız veriler:** Hiçbiri. Uygulama kişisel veri toplamaz, analiz veya reklam aracı içermez, kullanıcı hesabı gerektirmez ve hiçbir veriyi Gursoft'a veya üçüncü taraflara göndermez.
 
 **Cihazınızda saklananlar:**
-- Eklediğiniz FTP sunucu bilgileri (sunucu adresi, port, kullanıcı adı, şifre). Bu bilgiler yalnızca cihazınızda, işletim sisteminin güvenli kasasında (iOS Keychain / Android Keystore) şifreli olarak saklanır.
-- Uygulama ayarları (tema, dil, editör ve renk tercihleri).
-- Çalışma alanınızdaki ve indirdiğiniz dosyalar.
+- FTP ve SSH sunucu bilgileriniz (sunucu adresi, kullanıcı adı, şifre, özel anahtar) yalnızca cihazınızda, işletim sisteminin güvenli kasasında (iOS Keychain / Android Keystore) şifreli olarak saklanır.
+- Düzenlediğiniz dosyalar ve uygulama ayarları (tema, renkler, yazı boyutu) yalnızca cihazınızda saklanır.
 
-**Ağ bağlantıları:** Uygulama yalnızca sizin eklediğiniz FTP/FTPS sunucularına, sizin başlattığınız işlemler için bağlanır. Dosyalarınız doğrudan cihazınız ile sunucunuz arasında aktarılır; geliştiricinin sunucularından geçmez. Düz FTP şifresizdir; hassas veriler için FTPS/FTPES kullanmanızı öneririz.
+**Ağ bağlantıları:** Uygulama yalnızca sizin eklediğiniz sunuculara, sizin başlattığınız FTP/FTPS veya SSH bağlantılarıyla bağlanır. Bu bağlantılarda aktarılan veriler doğrudan cihazınız ile kendi sunucunuz arasında gider; Gursoft bu verilere erişemez.
 
-**İzinler:** Dosya erişim izni yalnızca sizin seçtiğiniz dosya ve klasörleri okumak/yazmak ve FTP ile göndermek için kullanılır.
+**Silme:** Uygulamayı sildiğinizde cihazdaki tüm uygulama verileri silinir. Sunucu kayıtlarını uygulama içinden istediğiniz zaman silebilirsiniz.
 
-**Verilerin silinmesi:** Uygulamayı sildiğinizde cihazdaki tüm veriler silinir. Sunucu bilgilerini uygulama içinden istediğiniz zaman silebilirsiniz.
+**Çocuklar:** Uygulama çocuklara yönelik değildir ve hiçbir yaş grubundan veri toplamaz.
 
-**Çocuklar:** CodeDog çocuklardan bilerek veri toplamaz.
+**Değişiklikler:** Bu politika değişirse güncel hâli bu sayfada yayınlanır.
 
-**Değişiklikler:** Bu politika güncellenirse bu sayfada yayımlanır.
-
-**İletişim:** info@gursoft.com
+**İletişim:** info@gursoft.com · +90 505 824 53 05
 
 ---
 
 ## English
 
-CodeDog is an app for editing PHP files and transferring files with your own FTP servers. We respect your privacy.
+CodeDog Web Developer (the "App") is a code editor, FTP/FTPS client and SSH terminal for web developers.
 
-**Data we collect:** None. CodeDog has no accounts, collects no personal data, contains no ads or analytics, does not track you, and sends no data to the developer or any third party.
+**Data we collect:** None. The App does not collect personal data, contains no analytics or advertising SDKs, requires no account, and sends no data to Gursoft or any third party.
 
 **Stored on your device:**
-- FTP server details you add (host, port, username, password), stored encrypted only on your device in the system's secure storage (iOS Keychain / Android Keystore).
-- App settings (theme, language, editor and color preferences).
-- Files in your workspace and files you download.
+- Your FTP and SSH server details (host, user name, password, private key) are stored only on your device, encrypted in the operating system's secure storage (iOS Keychain / Android Keystore).
+- Files you edit and app settings (theme, colors, font size) are stored only on your device.
 
-**Network connections:** The app connects only to the FTP/FTPS servers you add, for actions you start. Files travel directly between your device and your server and never pass through the developer's servers. Plain FTP is unencrypted; we recommend FTPS/FTPES for sensitive data.
+**Network connections:** The App connects only to servers you add, using FTP/FTPS or SSH connections you start. Data in these connections travels directly between your device and your own server; Gursoft has no access to it.
 
-**Permissions:** File access is used only to read/write the files and folders you choose and to send them via FTP.
+**Deletion:** Deleting the App removes all of its data from your device. You can delete saved servers inside the App at any time.
 
-**Data deletion:** Deleting the app removes all its data from your device. You can remove server details inside the app at any time.
+**Children:** The App is not directed at children and collects no data from any age group.
 
-**Children:** CodeDog does not knowingly collect data from children.
+**Changes:** If this policy changes, the current version will be published on this page.
 
-**Changes:** Updates to this policy will be published on this page.
-
-**Contact:** info@gursoft.com
+**Contact:** info@gursoft.com · +90 505 824 53 05
