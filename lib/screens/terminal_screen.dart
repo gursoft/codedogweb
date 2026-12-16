@@ -29,7 +29,7 @@ Future<bool> confirmHostKey(BuildContext context, String type, String fingerprin
           if (changed) ...[
             const SizedBox(height: 8),
             Text(s.t('hostKeyOld'), style: Theme.of(ctx).textTheme.labelMedium),
-            SelectableText(known ?? '', style: const TextStyle(fontFamily: 'monospace', fontSize: 12)),
+            SelectableText(known, style: const TextStyle(fontFamily: 'monospace', fontSize: 12)),
           ],
         ]),
       ),
