@@ -6,12 +6,21 @@ cd "$(dirname "$0")"
 # 1) Platform klasörleri (mevcut lib/ ve pubspec.yaml'a dokunmaz)
 flutter create --org com.gursoft --project-name codedog --platforms android,ios .
 
+# 1b) Ayrı uygulama kimliği: eski "CodeDog" (com.gursoft.codedog) ile çakışmasın,
+#     iki uygulama aynı telefonda yan yana kurulabilsin.
+#     Dart paket adı (codedog) değişmez; yalnızca Android applicationId ve iOS bundle id değişir.
+APP_ID=com.gursoft.codedogweb
+for f in android/app/build.gradle android/app/build.gradle.kts; do
+  [ -f "$f" ] && sed -i.bak -E "s/(applicationId[ =]*\")com\.gursoft\.codedog\"/\1$APP_ID\"/" "$f" && rm -f "$f.bak"
+done
+[ -f ios/Runner.xcodeproj/project.pbxproj ] && sed -i.bak -E "s/PRODUCT_BUNDLE_IDENTIFIER = com\.gursoft\.codedog([;.])/PRODUCT_BUNDLE_IDENTIFIER = $APP_ID\1/g" ios/Runner.xcodeproj/project.pbxproj && rm -f ios/Runner.xcodeproj/project.pbxproj.bak
+
 # 2) Android izinleri + uygulama adı
 cp platform_overrides/android/AndroidManifest.xml android/app/src/main/AndroidManifest.xml
 
 # 3) Android minSdk 23 (şifreli depolama için)
 for f in android/app/build.gradle android/app/build.gradle.kts; do
-  [ -f "$f" ] && sed -i.bak -E 's/minSdk( =|) *flutter\.minSdkVersion/minSdk\1 23/' "$f" && rm -f "$f.bak"
+  [ -f "$f" ] && sed -i.bak -E 's/minSdk( =)? *flutter\.minSdkVersion/minSdk\1 23/' "$f" && rm -f "$f.bak"
 done
 
 # 3b) iOS: yalnızca iPhone (iPad desteği kapalı)

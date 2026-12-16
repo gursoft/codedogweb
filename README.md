@@ -27,6 +27,8 @@ Proje Android Studio ile açılır; aynı koddan hem Android (APK/AAB) hem iOS (
 
 Alt menü: **Sunucular (FTP) · SSH · Telefon · Ayarlar**
 
+Uygulama kimliği: **`com.gursoft.codedogweb`** (Android `applicationId` ve iOS bundle id). Eski CodeDog uygulamasından (`com.gursoft.codedog`) ayrı bir uygulamadır; ikisi aynı telefona yan yana kurulabilir. Kimliği `setup.sh` içindeki `APP_ID` belirler.
+
 ## Android Studio ile açma
 
 1. Android Studio → **Settings → Plugins** → **Flutter** eklentisini kurun (Dart da birlikte gelir).
