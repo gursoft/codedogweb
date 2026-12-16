@@ -1,0 +1,52 @@
+name: codedog
+description: CodeDog Web Developer - multi-language web code editor, FTP client and SSH terminal for Android and iOS.
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+  ftpconnect: ^2.0.7
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  file_picker: ^10.3.3
+  permission_handler: ^12.0.1
+  flutter_foreground_task: 8.17.0
+  file_icon: ^1.0.0
+  # SSH (Secure Shell) istemcisi - saf Dart, Android + iOS
+  dartssh2: ^4.4.0
+  # Terminal emülatörü. pub.dev'deki 4.0.0 (2024) yeni Flutter sürümleriyle derlenmeyebildiği
+  # için GitHub'daki güncel sürüm sabit bir commit ile kullanılıyor.
+  xterm:
+    git:
+      url: https://github.com/TerminalStudio/xterm.dart.git
+      ref: d35ba2cc72d0b89b0fd19af69d57df2c02f26a16
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/logo/codedog_icon_1024.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#111725"
+  adaptive_icon_foreground: assets/logo/codedog_foreground_1024.png
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo/
