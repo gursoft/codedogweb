@@ -107,7 +107,7 @@ class Syntax {
 
       if (takeScript) {
         // <script ...> etiketi işaretlemede kalır, içerik betik dilinde
-        out.add(Region(pos, sm!.end, markupMode ? markupDef : base, host: host));
+        out.add(Region(pos, sm.end, markupMode ? markupDef : base, host: host));
         final isStyle = sm.group(1)!.toLowerCase() == 'style';
         final close = _firstFrom(isStyle ? _styleClose : _scriptClose, text, sm.end);
         final cEnd = close == null || close.start > end ? end : close.start;
