@@ -30,8 +30,6 @@ done
 PLIST=ios/Runner/Info.plist
 if command -v /usr/libexec/PlistBuddy >/dev/null 2>&1; then
   pb() { /usr/libexec/PlistBuddy -c "$1" "$PLIST" 2>/dev/null || true; }
-  # Yalnızca standart şifreleme (SSH, FTPS/TLS) kullanılır: ihracat beyanı muaf.
-  pb "Add :ITSAppUsesNonExemptEncryption bool false"
   pb "Set :CFBundleDisplayName CodeDog Web Developer"
   pb "Add :CFBundleDisplayName string CodeDog Web Developer"
   pb "Add :UIFileSharingEnabled bool true"
